@@ -1,0 +1,1 @@
+> This project forks the outline plugin from https://github.com/cqroot/joplin-outline
